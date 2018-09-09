@@ -1,6 +1,6 @@
 I designed and developed more than 5 web apps with Laravel. As a result I have many mini code that I can share with you to inspire you and you can use them to improve your projects!
 ## 1- Optimizer middleware(Gzip & compressor), Optimization.php
-This is a single file(Laravel middleware) you can add it to your project to enabling Gzip and HTML compressing. File name in repository is Optimization.php .
+This is a single file(Laravel middleware) you can add it to your project to enabling Gzip and HTML compressing. File name in repository is `Optimization.php` .
 Please note that you should define this middleware in your `kernel.php` :
 
 ` protected $routeMiddleware = [`
