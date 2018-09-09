@@ -12,6 +12,7 @@ Please note that you should define this middleware in your `kernel.php` :
 And: 
 
   `protected $middlewareGroups = [`
+
         `.`
 
         . 
