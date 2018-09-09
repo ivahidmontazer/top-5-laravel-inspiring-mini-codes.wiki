@@ -12,14 +12,14 @@ Please note that you should define this middleware in your `kernel.php` :
 And: 
 
   `protected $middlewareGroups = [`
-        .
+        `.`
 
         . 
 
         .
 
 
-        'web' => [`
+        'web' => [
 
             \App\Http\Middleware\Optimization::class,
         ],
