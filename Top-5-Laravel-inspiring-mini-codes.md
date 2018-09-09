@@ -13,7 +13,7 @@ And:
 
   `protected $middlewareGroups = [`
 
-        `.`
+        .
 
         . 
 
