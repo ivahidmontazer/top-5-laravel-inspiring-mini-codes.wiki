@@ -3,13 +3,13 @@ I designed and developed more than 5 web apps with Laravel. As a result I have m
 This is a single file(Laravel middleware) you can add it to your project to enabling Gzip and HTML compressing. File name in repository is `Optimization.php` .
 Please note that you should define this middleware in your `kernel.php` :
 
-  protected $routeMiddleware = [
+  `protected $routeMiddleware = [`
         'optimize' => \App\Http\Middleware\Optimization::class,
   
     ];
 And: 
 
-  protected $middlewareGroups = [
+  `protected $middlewareGroups = [`
         'web' => [
             .
             .
