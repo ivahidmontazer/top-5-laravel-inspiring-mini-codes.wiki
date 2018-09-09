@@ -4,7 +4,7 @@ This is a single file(Laravel middleware) you can add it to your project to enab
 Please note that you should define this middleware in your `kernel.php` :
 
   `protected $routeMiddleware = [`
-        'optimize' => \App\Http\Middleware\Optimization::class,
+        `'optimize' => \App\Http\Middleware\Optimization::class,`
   
     ];
 And: 
