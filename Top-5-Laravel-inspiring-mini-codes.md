@@ -5,7 +5,7 @@ Please note that you should define this middleware in your `kernel.php` :
 
   `protected $routeMiddleware = [`
 
-        `'optimize' => \App\Http\Middleware\Optimization::class,`
+        'optimize' => \App\Http\Middleware\Optimization::class,
 
   
     ];
@@ -19,9 +19,9 @@ And:
         .
 
 
-        `'web' => [`
+        'web' => [`
 
-            `\App\Http\Middleware\Optimization::class,`
+            \App\Http\Middleware\Optimization::class,
         ],
 
         'api' => [
