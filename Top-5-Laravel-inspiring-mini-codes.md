@@ -14,12 +14,6 @@ And:
   `protected $middlewareGroups = [`
         `'web' => [`
 
-            `.`
-
-            `.`
-
-            `.`
-
             `\App\Http\Middleware\Optimization::class,`
         ],
 
