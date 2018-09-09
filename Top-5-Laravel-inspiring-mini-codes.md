@@ -30,3 +30,5 @@ And:
             'optimize',
         ],
     ];
+
+Please check your browser network inspector for Content-Length header before/after implement this code.
