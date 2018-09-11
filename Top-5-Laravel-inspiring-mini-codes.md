@@ -38,4 +38,4 @@ Please check your browser network inspector for **Content-Length** header before
 - Enable Gzip
 - Caching requests
 - Redirect from http to https, remove www and index.php, Authorization header, remove trailing /
-File name in repository is .htaccess
+File name in repository is `.htaccess`
