@@ -37,5 +37,5 @@ Please check your browser network inspector for **Content-Length** header before
 ## 2- This Larvel mini code(Apache .htaccess) will help to: 
 - Enable Gzip
 - Caching requests
-- Redirect from http to https, remove www and index.php, Authorization header, remove trailing /
+- Redirect from http to https, remove www and index.php, handle authorization header, remove trailing /
 File name in repository is `.htaccess`
