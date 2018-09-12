@@ -39,3 +39,6 @@ Please check your browser network inspector for **Content-Length** header before
 - Caching requests
 - Redirect from http to https, remove www and index.php, handle authorization header, remove trailing /
 File name in repository is `.htaccess`
+
+## 3- AppMailer.php , a simple class for sending emails. 
+AppMailer.php class is a simple class which is injectable(DI) to your Laravel classes. You can write custom methods for sending different types of mails in this class. You can use it for send welcome, contact us, ... mails, also. 
