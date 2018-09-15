@@ -43,4 +43,4 @@ File name in repository is `.htaccess`
 ## 3- AppMailer.php , a simple class for sending emails:
 `AppMailer.php` class is a simple class which is injectable(DI) to your Laravel classes. You can write custom methods for sending different types of mails in this class. You can use it to send welcome, contact us, ... mails, also. 
 
-4- Session timeout handler for more security:
+## 4- Session timeout handler for more security:
