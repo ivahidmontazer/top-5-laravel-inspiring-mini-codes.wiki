@@ -1,6 +1,6 @@
 I designed and developed more than 5 web apps with **Laravel**. As a result I have many mini code that I can share with you to inspire you and you can use them to improve your **projects**!
 
-## 1- Optimizer middleware(enable Gzip & HTML compressor), Optimization.php
+## 1- Optimizer middleware(enable Gzip & HTML compressor), Optimization.php :
 This is a single file(**Laravel middleware**) you can add it to your project to **enabling Gzip** and **HTML compressing**. File name in repository is `Optimization.php` .
 Please note that you should define this middleware in your `kernel.php` :
 
@@ -40,5 +40,7 @@ Please check your browser network inspector for **Content-Length** header before
 - Redirect from http to https, remove www and index.php, handle authorization header, remove trailing /
 File name in repository is `.htaccess`
 
-## 3- AppMailer.php , a simple class for sending emails. 
+## 3- AppMailer.php , a simple class for sending emails:
 `AppMailer.php` class is a simple class which is injectable(DI) to your Laravel classes. You can write custom methods for sending different types of mails in this class. You can use it to send welcome, contact us, ... mails, also. 
+
+4- Session timeout handler for more security:
