@@ -48,12 +48,19 @@ Session timeout handler is a Laravel middleware which will help you to prevent y
 Don't forget to add it to your `kernel.php` file and apply it to your routes:
 
 `protected $routeMiddleware = [`
+
     `'timeout'       =>  \App\Http\Middleware\SessionTimeout::class,`
+
 `];`
 
 `Route::group([`
+
     `'prefix'        =>  'dashboard',`
+
     `'middleware'    =>  ['web', 'auth', 'timeout'],`
+
     `'namespace'     =>  'Dashboard',`
+
 `], function() {`
+
 `});`
