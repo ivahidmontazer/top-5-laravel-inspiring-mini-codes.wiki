@@ -57,3 +57,7 @@ Don't forget to add it to your `kernel.php` file and apply it to your routes:
     `'namespace'     =>  'Dashboard',`
 `], function() {`
 `});`
+
+## Default order by for all eloquent models: 
+This is a Laravel scope which will order your eloquent models automatically.
+File name in repository is: `OrderingTrait.php` , `OrderingScope.php`
