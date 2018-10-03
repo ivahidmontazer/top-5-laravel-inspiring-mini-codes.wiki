@@ -63,12 +63,18 @@ This is a Laravel scope which will order your eloquent models automatically.
 Files names in repository are: `OrderingTrait.php` , `OrderingScope.php`
 How do I use it? 
 First you should use trait in your model: 
+
 `class Time extends Model`
 `{`
 
     `use OrderingTrait;`
+
 Then set what field you want to be used in order by:
+
 `protected static $order = 'full_name';`
+
 And finally direction of order by: 
+
 `protected static $direction = 'desc';`
+
 All done!
