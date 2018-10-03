@@ -60,4 +60,15 @@ Don't forget to add it to your `kernel.php` file and apply it to your routes:
 
 ## 5- Default order by for all eloquent models: 
 This is a Laravel scope which will order your eloquent models automatically.
-File name in repository is: `OrderingTrait.php` , `OrderingScope.php`
+Files names in repository are: `OrderingTrait.php` , `OrderingScope.php`
+How do I use it? 
+First you should use trait in your model: 
+`class Time extends Model`
+`{`
+
+    `use OrderingTrait;`
+Then set what field you want to be used in order by:
+`protected static $order = 'full_name';`
+And finally direction of order by: 
+`protected static $direction = 'desc';`
+All done!
